@@ -12,6 +12,10 @@
 
 Alkhamis B. A., Elrefaey B. H., Almohiza M. A., Alahmari K. A., Alshahrani M. S., Alnakhli H. H., Koura G., Mukherjee D., Kardm S. M., Alyazedi F. M., Reddy R. S. "Cognition, fear, and falls: psychological predictors of balance impairment in community-dwelling older adults." *Frontiers in Psychiatry* 2025; 16: 1610894, published 3 June 2025. [doi:10.3389/fpsyt.2025.1610894](https://doi.org/10.3389/fpsyt.2025.1610894) · [Europe PMC](https://europepmc.org/article/PMC/PMC12170642).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The paper's only supplementary file is `Table1.xlsx`: one sheet, 84 rows, 10 columns (named in the table below). The CSV in this repository is a transcription of it with a participant number added.
@@ -191,7 +195,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding). "This study was supported by the Deanship of Research and Graduate Studies at King Khalid University through the General Research Project (Grant Number: GRP/74/46)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
