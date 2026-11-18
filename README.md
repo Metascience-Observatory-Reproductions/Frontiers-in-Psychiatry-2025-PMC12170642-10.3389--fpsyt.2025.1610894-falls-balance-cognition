@@ -30,6 +30,8 @@ The paper never says the values were simulated.
 ## Finding
 
 ```python
+import numpy as np
+
 np.random.seed(42)
 age    = np.random.normal(72.54, 6.32, 84)
 gender = np.random.choice(["Male", "Female"], 84, p=[0.429, 0.571])
